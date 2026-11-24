@@ -38,6 +38,7 @@ The floor() function rounds off decimal to nearest lower integer.
 
 E.g. floor of 3.166 is 3.
 """
+# -4 -3.1666 -3 -2 -1 0 1 2 3 3.6667 4
 arr = np.floor([-3.1666, 3.6667])
 print(arr)
 

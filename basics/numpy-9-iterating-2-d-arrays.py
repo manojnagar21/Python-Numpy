@@ -44,7 +44,16 @@ In basic for loops, iterating through each scalar of an array we need to use n f
 """
 
 
-arr = np.array([[[1, 2], [3, 4]], [[5, 6], [7, 8]]])
+arr = np.array([
+                [
+                    [1, 2], 
+                    [3, 4]
+                ], 
+                [
+                    [5, 6], 
+                    [7, 8]
+                ]
+            ])
 for x in np.nditer(arr):
     print(x)
     
@@ -86,7 +95,8 @@ fruits = ["apple", "banana", "cherry"]
 for index, value in enumerate(fruits):
     print(index, value)
 
-arr = np.array([1, 2, 3])
+arr = np.array([[1, 2, 3, 4], 
+                [5, 6, 7, 8]])
 
 for idx, x in np.ndenumerate(arr):
     print(idx, x)
