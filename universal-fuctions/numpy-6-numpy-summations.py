@@ -63,6 +63,6 @@ E.g. The partial sum of [1, 2, 3, 4] would be [1, 1+2, 1+2+3, 1+2+3+4] = [1, 3, 
 
 Perfom partial sum with the cumsum() function.
 """
-arr = np.array([1, 2, 3])
+arr = np.array([1, 3, 6])
 newarr = np.cumsum(arr)
 print(newarr)
