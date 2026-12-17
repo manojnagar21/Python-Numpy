@@ -60,10 +60,12 @@ To find only the values in the first set that is NOT present in the seconds set,
 Example
 Find the difference of the set1 from set2:
 """
-set1 = np.array([1, 2, 3, 4])
-set2 = np.array([3, 4, 5, 6])
+set1 = np.array([1, 2, 3, 4, 1])
+set2 = np.array([3, 4, 5, 6, 5])
 
 newarr = np.setdiff1d(set1, set2, assume_unique=True)
+print(newarr)
+newarr = np.setdiff1d(set1, set2)
 print(newarr)
 
 
@@ -77,8 +79,8 @@ To find only the values that are NOT present in BOTH sets, use the setxor1d() me
 Example
 Find the symmetric difference of the set1 and set2:
 """
-set1 = np.array([1, 2, 3, 4])
-set2 = np.array([3, 4, 5, 6])
+set1 = np.array([1, 2, 3, 4, 2])
+set2 = np.array([3, 4, 5, 6, 6])
 
 newarr = np.setxor1d(set1, set2, assume_unique=True)
 print(newarr)
